@@ -1,2 +1,4 @@
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anilkumawat1&" alt="anilkumawat1" /></p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Anilkumawat1&theme=github-dark&hide_border=true" alt="GitHub Streak" />
+</p>
